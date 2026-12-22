@@ -3,6 +3,44 @@ import ProjectClient from "./ProjectClient";
 
 // 1. IL NOSTRO MINI-DATABASE
 const PROJECTS_DB = {
+  "cnext-rebranding": {
+    title: "C.NEXT Corporate Rebranding",
+    category: "Digital Rebrand, Agentic AI Workflow & Ecosystem Platform",
+    websiteUrl: "https://cnexthub.com",
+    heroImage: "https://assets.gabrielmihali.com/image601.webp",
+    seqImage1: "https://assets.gabrielmihali.com/image602.webp",
+    seqImage2: "https://assets.gabrielmihali.com/image603.webp",
+    preGridImage: "https://assets.gabrielmihali.com/image604.webp",
+    gridImageLeft: "https://assets.gabrielmihali.com/image605-left.webp",
+    gridImageRight: "https://assets.gabrielmihali.com/image605-right.webp",
+    intro: "Four years after building C.NEXT's first digital foundation, I led the complete evolution of its corporate website to reflect a bolder brand identity and a much larger innovation ecosystem. Moving away from legacy page builders, I orchestrated an agentic and generative AI-assisted workflow—connecting visual prototyping, WordPress MCP, and automated quality audits—to launch a fast, editorial-grade platform built to scale across C.NEXT's national hubs.",
+    client: "C.NEXT S.p.A. Società Benefit",
+    role: "Lead Web Architect & Digital Strategy Lead",
+    year: "2026",
+    challenge: "A growing innovation network cannot afford a slow, rigid website. The previous portal carried the weight of a legacy builder, making visual consistency hard to maintain and slowing down everyday publishing. At the same time, migrating a live corporate platform meant protecting years of organic SEO authority, keeping daily CRM-to-newsletter operations uninterrupted for roughly 15,000 contacts, and turning a static list of companies into a structured, value-generating database.",
+    objective: "Reimagine the entire digital experience around the new Brand Manual while giving the internal team effortless publishing autonomy. Alongside a cleaner, faster WordPress architecture, a core objective was designing a modular authentication system for the company network: offering public visitors a curated preview of C.NEXT's ecosystem, while unlocking the full directory of over 100 companies and core competencies—complete with detailed profiles, direct contacts, and multi-criteria filtering—exclusively for registered users.",
+    results: "Launched a fully rebuilt 19-page corporate platform, a zero-code editorial magazine engine, and a custom member-gated company directory complete with in-page registration, dedicated login portal, and real-time AJAX filtering. By combining agentic AI orchestration with automated auditing, I validated 36 clean 301 SEO redirects at 100% accuracy (distilled from 270 legacy URLs) and audited over 100 company profiles prior to go-live—turning a high-risk migration into a controlled, high-impact digital leap.",
+    marqueeText: "• DIGITAL REBRANDING • AGENTIC AI WORKFLOWS • GENERATIVE AI • MODULAR AUTH SYSTEM • ZERO-LOSS SEO MIGRATION"
+  },
+  "faotto-imbiancatura": {
+    title: "Faotto Imbiancatura",
+    category: "Brand Storytelling, Astro Architecture & Interactive UX",
+    websiteUrl: "https://faotto-imbiancatura.com",
+    heroImage: "https://assets.gabrielmihali.com/image701.webp",
+    seqImage1: "https://assets.gabrielmihali.com/image702.webp",
+    seqImage2: "https://assets.gabrielmihali.com/image703.webp",
+    preGridImage: "https://assets.gabrielmihali.com/image704.webp",
+    gridImageLeft: "https://assets.gabrielmihali.com/image705.webp",
+    gridImageRight: "https://assets.gabrielmihali.com/image706.webp",
+    intro: "How do you translate over 60 years of artisanal painting craftsmanship into a digital experience that feels both timeless and unexpectedly modern? For Faotto, a family-run Italian company serving residential and industrial clients, I designed and built a bespoke static website from the ground up—blending editorial visual storytelling, an agentic AI-accelerated development workflow, and a playful interactive twist that lets visitors experience the brand's craft firsthand.",
+    client: "Faotto Imbiancatura e Verniciatura",
+    role: "Digital Architect & Frontend Developer",
+    year: "2026",
+    challenge: "Traditional local businesses often settle for generic templates that fail to convey real quality and trust. Faotto needed a sharp, high-contrast digital presence faithful to custom editorial mockups, backed by a secure, fast, and rock-solid Cloudflare architecture capable of serving rich photography and a full-screen Hero video smoothly on mobile—without heavy CMS overhead, intrusive cookie banners, or any disruption to the active courtesy page already live on the domain.",
+    objective: "Craft a lightweight, zero-bloat web platform using Astro, TypeScript, and Cloudflare's edge infrastructure (Workers and R2), built to be GDPR-compliant by design with self-hosted typography and zero third-party trackers. Beyond clear service discovery and frictionless quote requests, the goal was to replace forgettable corporate fillers with a signature interactive feature that genuinely reflects the client's identity.",
+    results: "Launched a fast, 6-page static showcase shipping roughly 13.6 kB of gzipped JavaScript across the entire site, paired with a 15-photo asymmetric Bento gallery and a custom HTML5 Canvas painting wall—complete with realistic flat brushstrokes, subtle paint drips, a persistent paintbrush cursor, and real-time wall coverage tracking. Powered by an agentic and generative AI workflow from initial scaffolding to iterative visual refinement, the project proved how modern edge architecture can turn an artisanal heritage into a standout digital brand.",
+    marqueeText: "• AGENTIC AI ENGINEERING • ASTRO STATIC ARCHITECTURE • CLOUDFLARE EDGE & R2 • GDPR BY DESIGN • INTERACTIVE CANVAS UX"
+  },
   "cnext-hub": {
     title: "C.NEXT Corporate Hub",
     category: "Custom WordPress Architecture and AI-Assisted Development",
@@ -100,7 +138,7 @@ const PROJECTS_DB = {
   },
 };
 
-const PROJECT_ORDER = ["cnext-hub", "streamyard", "cnext-system", "multi-hub-automation", "custom-b2b-platform"];
+const PROJECT_ORDER = ["faotto-imbiancatura", "cnext-rebranding", "cnext-hub", "streamyard", "cnext-system", "multi-hub-automation", "custom-b2b-platform"];
 
 // 2. LA MAGIA: Genera le pagine in modo statico al momento del build (SSG)
 export function generateStaticParams() {

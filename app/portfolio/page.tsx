@@ -7,6 +7,22 @@ import { motion, useScroll, useTransform, MotionValue } from "framer-motion";
 
 const PROJECTS = [
   {
+    id: 7,
+    title: "Faotto Imbiancatura",
+    category: "Brand Storytelling, Astro Architecture & Interactive UX",
+    slug: "faotto-imbiancatura",
+    image: "https://assets.gabrielmihali.com/image701.webp",
+    colSpan: 2,
+  },
+  {
+    id: 6,
+    title: "C.NEXT Corporate Rebranding",
+    category: "Digital Rebrand, Agentic AI Workflow & Ecosystem Platform",
+    slug: "cnext-rebranding",
+    image: "https://assets.gabrielmihali.com/image601.webp",
+    colSpan: 2,
+  },
+  {
     id: 1,
     title: "C.NEXT Corporate Hub",
     category: "Custom Web Architecture and Development",
